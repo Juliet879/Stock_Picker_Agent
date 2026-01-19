@@ -14,7 +14,7 @@ def run():
     Run the crew.
     """
     inputs = {
-        'sector': 'Airlines '
+        'sector': 'Technology '
     }
 
     try:
